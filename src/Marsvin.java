@@ -3,7 +3,7 @@ public class Marsvin {
     private String race;
     private int foodWeight;
 
-    public Marsvin(String name) {
+    public Marsvin(String name, String race, int foodWeight) {
         this.name = name;
         this.race = race;
         this.foodWeight = foodWeight;
@@ -25,8 +25,8 @@ public class Marsvin {
         this.name = name;
     }
 
-    public void setcolor(String color) {
-        this.race = color;
+    public void setRace(String race) {
+        this.race = race;
     }
 
     public void setFoodWeight(int foodWeight) {
@@ -34,6 +34,11 @@ public class Marsvin {
     }
 
     public void makeSound() {
-        System.out.println("Bjef!");
+        System.out.println("Piv!");
+    }
+
+    @Override
+    public String toString() {
+        return name + " (" + race + ") - " + foodWeight + " g";
     }
 }
