@@ -1,0 +1,3 @@
+John;Glathaaret;250
+Elisabeth;Rosen;125
+Adam;Rosen;175
